@@ -78,20 +78,28 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="786" height="595" alt="image" src="https://github.com/user-attachments/assets/4042fa70-2c05-4405-bd26-c08c09584058" />
+
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="782" height="538" alt="image" src="https://github.com/user-attachments/assets/b5994df5-1868-4bb8-9472-c0cbedffb893" />
+<img width="764" height="772" alt="image" src="https://github.com/user-attachments/assets/9327f870-461e-486f-8be8-7d8aa93d5796" />
+
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="777" height="541" alt="image" src="https://github.com/user-attachments/assets/318b17a7-a8fa-4c65-9749-24a6289be39c" />
+
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="767" height="507" alt="image" src="https://github.com/user-attachments/assets/fd9d394d-488e-41a4-8dbd-633ba3509154" />
+<img width="753" height="433" alt="image" src="https://github.com/user-attachments/assets/3166ad36-7b09-4037-962c-563c00365835" />
+<img width="776" height="665" alt="image" src="https://github.com/user-attachments/assets/19768c65-6f0d-4a7d-8836-2be1b3b3ac52" />
+<img width="765" height="262" alt="image" src="https://github.com/user-attachments/assets/2419f09b-253d-4279-b0ec-29fa34729ece" />
+
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Foi bem interessante, ouvia bastante sobre agentes, harness e tudo mais mas não tinha efetivamente botado a mão na massa e entendido exatamente como funcionava.
